@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+		<title>Clock Business Model</title>
+		<meta charset="utf-8">
+		<meta name="author" content="Very Goods">
+		<meta name="Description" content="Very Goods Business Model">
+    	<meta name="viewport" content="width=device-width, initial-scale=1"/>
+		<link rel="icon" href="/favicon.ico">
+		<link rel="stylesheet" type="text/css" href="style.css">
+    <style type="text/css">
+      html, body {
+
+        height: 100%;
+        width: 100%;
+        }
+      * {
+        margin: 0;
+        padding: 0;
+        }
+      td {
+        text-align: center;
+      }
+      #box {
+        text-align: center;
+        padding: 3px 0 3px 0;
+        color: #000;
+      }
+      #container {
+        height: 100%;
+        vertical-align: middle;
+
+		color: #000;
+      }
+      #clock {
+        fill: none;
+        stroke-linecap: round;
+        color: #000;
+		background: url('http://cl.ly/image/2J3B2u0a0B1r/Image%202014-12-03%20at%201.59.40%20PM.png')
+      }
+      #h_pointer {
+        stroke: #000;
+        stroke-width: 2px;
+      }
+      #delimiters, #s_pointer {
+        stroke: #000;
+        stroke-width: 1px;
+      }
+      #m_pointer {
+        stroke: #000;
+        stroke-width: 2px;
+      }
+      #numbers {
+		font-family: sans-serif;
+        font-size: 11px !important;
+        color:black !important;      
+      }
+    </style>
+    <script language="javascript" type="text/javascript">
+      function timerTick() {
+        with (new Date()) {
+          var h, m, s;
+          
+          h = 30 * ((getHours() % 12) + getMinutes() / 60);
+          m = 6 * getMinutes();
+          s = 6 * getSeconds();
+
+          document.getElementById('h_pointer').setAttribute('transform', 'rotate(' + h + ', 50, 50)');
+          document.getElementById('m_pointer').setAttribute('transform', 'rotate(' + m + ', 50, 50)'); 
+          document.getElementById('s_pointer').setAttribute('transform', 'rotate(' + s + ', 50, 50)');
+          
+          setTimeout(timerTick, 1000);
+        }
+      }
+    </script>
+  </head>
+  <body onload='timerTick()'>
+  
+  
+  <!DOCTYPE HTML>
+<html>
+	<head>
+
+<body >
+<header class="app-header">
+                <ul class="nav l-stuck">
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://verygoods.co/">Cover</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://verygoods.co/blog">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://verygoods.co/login">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">Business Model</a>
+                    </li>
+                </ul>
+            </header>
+<div class="all">
+<a href="/"><img class="small-logo" src="img/businessmodel-small-logo-5.png"></a>
+<a href="http://ourincrediblejourney.tumblr.com/" target=_blank><img style="float:right; width:50%;" src="http://41.media.tumblr.com/27b3a8f2b50f674327ab4df0c9bc9231/tumblr_n7pry50JjA1s6cn2lo2_1280.png"></a>
+    <noscript><div id='box'>Please enable JavaScript and refresh page.</div></noscript>
+    <table id='container'>
+      <tr>
+        <td>
+          <svg id='clock' viewBox='0 0 100 100' width='470' height='470'>
+            <circle id='surface' cx='50' cy='50' r='45'/>
+            <g id='pointers'>
+              <line id='h_pointer' x1='50' y1='50' x2='50' y2='27' />
+              <line id='m_pointer' x1='50' y1='50' x2='50' y2='13' />
+              <line id='s_pointer' x1='50' y1='50' x2='50' y2='13' />
+            </g>
+          </svg>
+        </td>
+      </tr>
+    </table>
+    
+
+<img src="img/businessmodel-clock.png">
+
+<br>
+<div class="product-info">
+	<p><a class="order-form" href="http://goo.gl/forms/6wTcKMpx2i" target=_blank>On sale soon. Reserve yours.</a></p>
+</div>
+</div>
+
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-44902152-6', 'auto');
+  ga('send', 'pageview');
+
+</script>
+  </body>
+</html>

@@ -1,0 +1,93 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure,  
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+/* END BIG CSS RESET */
+/* END BIG CSS RESET */
+/* END BIG CSS RESET */
+
+/* PIERATT COBBLED STYLES COMING ATCHA. I APOLOGIZE IN ADVANCE */
+/* PIERATT COBBLED STYLES COMING ATCHA. I APOLOGIZE IN ADVANCE */
+/* PIERATT COBBLED STYLES COMING ATCHA. I APOLOGIZE IN ADVANCE */
+
+*, *:before, *:after {
+  -moz-box-sizing: border-box; -webkit-box-sizing: border-box; box-sizing: border-box;
+ }
+body {
+	background-color:#fff;
+	color:#000;
+	font-family: 'Helvetica Neue', helvetica, sans-serif;
+	margin: 0 0 200px 0;
+	max-width: 300% !important;
+    overflow-x: hidden !important;
+	}
+.masthead {
+	position:fixed;
+	width:100%;
+	text-align: center;
+	margin: -400px auto 300px;
+	}
+.product {
+	width:200px;
+	}
+.product-row {
+	margin: 600px -150px 0 -50px;
+	}
+
+h1 {
+	font-size: 36px;
+	font-weight:bold;
+	}
+h2 {
+	font-size: 18px;
+	}
+
+img {
+	border:0px;
+}
+
+a {
+	text-decoration: none;
+
+}
+
+
+/*
+@media screen and (max-width: 570px) {
+.product {
+	width:100%;
+	}
+.product2 {
+display:none;
+	}
+.masthead {
+	margin-top:50px;
+	}
+} 
+*/
