@@ -15,44 +15,114 @@
   ],
   "rewrites": [
     {
-      "source": "/:path*",
+      "source": "/(.*)/",
       "has": [
         {
           "type": "host",
           "value": "(www\\.)?deadbookstore\\.com"
         }
       ],
-      "destination": "/deadbookstore.com/:path*"
+      "destination": "/deadbookstore.com/$1/index.html"
     },
     {
-      "source": "/:path*",
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?deadbookstore\\.com"
+        }
+      ],
+      "destination": "/deadbookstore.com/$1"
+    },
+    {
+      "source": "/",
       "has": [
         {
           "type": "host",
           "value": "(www\\.)?businessmodel\\.website"
         }
       ],
-      "destination": "/businessmodel.website/:path*"
+      "destination": "/businessmodel.website/index.html"
     },
     {
-      "source": "/:path*",
+      "source": "/(.*)/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?businessmodel\\.website"
+        }
+      ],
+      "destination": "/businessmodel.website/$1/index.html"
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?businessmodel\\.website"
+        }
+      ],
+      "destination": "/businessmodel.website/$1"
+    },
+    {
+      "source": "/",
       "has": [
         {
           "type": "host",
           "value": "(www\\.)?daywreckers\\.com"
         }
       ],
-      "destination": "/daywreckers.com/:path*"
+      "destination": "/daywreckers.com/index.html"
     },
     {
-      "source": "/:path*",
+      "source": "/(.*)/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?daywreckers\\.com"
+        }
+      ],
+      "destination": "/daywreckers.com/$1/index.html"
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?daywreckers\\.com"
+        }
+      ],
+      "destination": "/daywreckers.com/$1"
+    },
+    {
+      "source": "/",
       "has": [
         {
           "type": "host",
           "value": "(www\\.)?hessian\\.tv"
         }
       ],
-      "destination": "/hessian.tv/:path*"
+      "destination": "/hessian.tv/index.html"
+    },
+    {
+      "source": "/(.*)/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?hessian\\.tv"
+        }
+      ],
+      "destination": "/hessian.tv/$1/index.html"
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?hessian\\.tv"
+        }
+      ],
+      "destination": "/hessian.tv/$1"
     }
   ]
 }
