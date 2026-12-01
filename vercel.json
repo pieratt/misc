@@ -3,7 +3,12 @@
   "redirects": [
     {
       "source": "/",
-      "has": [{ "type": "host", "value": "(www\\.)?deadbookstore\\.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?deadbookstore\\.com"
+        }
+      ],
       "destination": "/1/",
       "permanent": false
     }
@@ -11,18 +16,43 @@
   "rewrites": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "(www\\.)?deadbookstore\\.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?deadbookstore\\.com"
+        }
+      ],
       "destination": "/deadbookstore.com/:path*"
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "(www\\.)?businessmodel\\.website" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?businessmodel\\.website"
+        }
+      ],
       "destination": "/businessmodel.website/:path*"
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "(www\\.)?daywreckers\\.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?daywreckers\\.com"
+        }
+      ],
       "destination": "/daywreckers.com/:path*"
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?hessian\\.tv"
+        }
+      ],
+      "destination": "/hessian.tv/:path*"
     }
   ]
 }
