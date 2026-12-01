@@ -123,6 +123,36 @@
         }
       ],
       "destination": "/hessian.tv/$1"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?okhillary\\.com"
+        }
+      ],
+      "destination": "/okhillary.com/index.html"
+    },
+    {
+      "source": "/(.*)/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?okhillary\\.com"
+        }
+      ],
+      "destination": "/okhillary.com/$1/index.html"
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?okhillary\\.com"
+        }
+      ],
+      "destination": "/okhillary.com/$1"
     }
   ]
 }
